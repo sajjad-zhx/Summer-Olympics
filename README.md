@@ -1,3 +1,5 @@
+Olympics Data Analysis & Medal Prediction
+
 Project Overview
 
 This project explores Olympics medal data to uncover historical trends and build a machine learning model to predict medal outcomes (Gold, Silver, Bronze).
